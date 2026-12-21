@@ -3,6 +3,8 @@
 **An anonymized case study of a B2B client portal for inventory, purchase
 orders, and scheduled releases.**
 
+![Client portal overview — interface recreation with fictional data](images/portal-overview-recreation.png)
+
 A US print and signage company stores printed materials for its clients and
 ships them in scheduled releases against purchase orders. For years that ran on
 e-mail: clients asking what is in stock, what has shipped, what is left on
